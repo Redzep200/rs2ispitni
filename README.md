@@ -1,0 +1,1 @@
+zurio sam dan te jeba
